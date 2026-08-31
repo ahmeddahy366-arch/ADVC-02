@@ -50,6 +50,7 @@
 
             #endregion
             #region Question2 
+            // Used Action<Product> because the lambda performs an action (printing directly to the console) without returning any value.
             //    Console.WriteLine("....Short Report--");
             //    Print_Reports.PrintReport(catalog,
             //  p =>
