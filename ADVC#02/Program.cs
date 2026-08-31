@@ -74,6 +74,7 @@
 
             #endregion
             #region Question3 
+            // Used Func<Product, string> because we need to transform a Product object into a string representation.
             //List<string>product1= Transform_Products.TransformProducts(catalog, p =>$" {p.Name}-(${ p.Price}) " );
             //     Console.WriteLine("--Summary Listt--");
 
