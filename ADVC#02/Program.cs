@@ -100,13 +100,14 @@
             #endregion
 
             #region Question4
-            Console.WriteLine("--- Low-Stock Alert ---");
-            List<Product> product5 = FilterProducts.FilterProduct(catalog, p => p.Stock < 20 );
+            // Used Predicate<Product> because it represents a condition (takes a Product and returns a bool) to test/filter products.
+            //Console.WriteLine("--- Low-Stock Alert ---");
+            //List<Product> product5 = FilterProducts.FilterProduct(catalog, p => p.Stock < 20 );
 
-              foreach ( Product product in product5 )
-            {
-                Console.WriteLine($"[LOW STOCK] {product.Name}: only {product.Stock} left!");
-            }
+            //  foreach ( Product product in product5 )
+            //{
+            //    Console.WriteLine($"[LOW STOCK] {product.Name}: only {product.Stock} left!");
+            //}
 
 
             #endregion
