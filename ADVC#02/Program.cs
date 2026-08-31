@@ -73,29 +73,42 @@
 
             #endregion
             #region Question3 
-           List<string>product1= Transform_Products.TransformProducts(catalog, p =>$" {p.Name}-(${ p.Price}) " );
-                Console.WriteLine("--Summary Listt--");
+            //List<string>product1= Transform_Products.TransformProducts(catalog, p =>$" {p.Name}-(${ p.Price}) " );
+            //     Console.WriteLine("--Summary Listt--");
 
-           for(int i=0; i<7; i++)
-            {
-                Console.WriteLine(product1[i]);
+            //for(int i=0; i<7; i++)
+            // {
+            //     Console.WriteLine(product1[i]);
 
-            }
+            // }
 
 
-            List<string> product2 = Transform_Products.TransformProducts(catalog, p => $" {p.Name}:{(p.Price>100? "Expensive!": "Affordable")}");
-            Console.WriteLine("--Price labels--");
+            // List<string> product2 = Transform_Products.TransformProducts(catalog, p => $" {p.Name}:{(p.Price>100? "Expensive!": "Affordable")}");
+            // Console.WriteLine("--Price labels--");
 
-            for (int i = 0; i < 7; i++)
-            {
-                Console.WriteLine(product2[i]);
+            // for (int i = 0; i < 7; i++)
+            // {
+            //     Console.WriteLine(product2[i]);
 
-            }
+            // }
 
 
 
 
             #endregion
+
+            #region Question4
+            Console.WriteLine("--- Low-Stock Alert ---");
+            List<Product> product5 = FilterProducts.FilterProduct(catalog, p => p.Stock < 20 );
+
+              foreach ( Product product in product5 )
+            {
+                Console.WriteLine($"[LOW STOCK] {product.Name}: only {product.Stock} left!");
+            }
+
+
+            #endregion
+
 
 
         }
