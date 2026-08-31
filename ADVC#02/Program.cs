@@ -50,27 +50,51 @@
 
             #endregion
             #region Question2 
-        //    Console.WriteLine("....Short Report--");
-        //    Print_Reports.PrintReport(catalog,
-        //  p =>
-        //  {
-        //      if (p.Id <= 6)
-        //          Console.WriteLine($"{p.Name}-${p.Price} ");
+            //    Console.WriteLine("....Short Report--");
+            //    Print_Reports.PrintReport(catalog,
+            //  p =>
+            //  {
+            //      if (p.Id <= 6)
+            //          Console.WriteLine($"{p.Name}-${p.Price} ");
 
-        //  });
-        //    Console.WriteLine("....Detailed Reportt--");
-        //    Print_Reports.PrintReport(catalog, p =>
-        //    {
-        //        if (p.Id <= 7)
-        //            Console.WriteLine($"[{p.Category}]{p.Name} | Price:${p.Price}| Stock:${p.Stock}");
+            //  });
+            //    Console.WriteLine("....Detailed Reportt--");
+            //    Print_Reports.PrintReport(catalog, p =>
+            //    {
+            //        if (p.Id <= 7)
+            //            Console.WriteLine($"[{p.Category}]{p.Name} | Price:${p.Price}| Stock:${p.Stock}");
 
-        //});
-
-
+            //});
 
 
-                
-            
+
+
+
+
+            #endregion
+            #region Question3 
+           List<string>product1= Transform_Products.TransformProducts(catalog, p =>$" {p.Name}-(${ p.Price}) " );
+                Console.WriteLine("--Summary Listt--");
+
+           for(int i=0; i<7; i++)
+            {
+                Console.WriteLine(product1[i]);
+
+            }
+
+
+            List<string> product2 = Transform_Products.TransformProducts(catalog, p => $" {p.Name}:{(p.Price>100? "Expensive!": "Affordable")}");
+            Console.WriteLine("--Price labels--");
+
+            for (int i = 0; i < 7; i++)
+            {
+                Console.WriteLine(product2[i]);
+
+            }
+
+
+
+
             #endregion
 
 
